@@ -1,0 +1,16 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+  resources:
+    - assets/
+    - data/
+website:
+  title: "Valério Souza Neto | Publication evidence"
+  search: false
+format:
+  html:
+    theme: none
+    toc: false
+    page-layout: full
